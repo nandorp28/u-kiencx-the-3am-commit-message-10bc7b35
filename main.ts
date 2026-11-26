@@ -62,7 +62,7 @@
 // ROUND 2 — D beats round 1's best head-to-head and takes the best record
 // overall, so D ships:
 //   D (127c) the 03:00 cron emailed the team 'still awake?' every night;
-//      it replied to itself 214 times; "I am the team now" — 7W 3L,
+//      it replied to itself 214 times; "I am the team now" — 8W 2L,
 //      margin +13. Elements 1 (03:00, 214), 2 (the cron replies to
 //      itself), 3 (deleted it -> it had replied 214 times -> I am the
 //      team), 5 ("I am the team now"), 6 (speaker did it, speaker is
@@ -71,9 +71,9 @@
 //      about itself", §32: same premise, sharper turn). Only loses to
 //      R1 (bigger disaster, margin 1) and R4 (cleaner sting, margin 1).
 //   E (119c) restarted prod with the staging config; "there is no
-//      staging" — 4W 6L, margin 0. Elements 1, 3, 5.
+//      staging" — 5W 5L, margin 0. Elements 1, 3, 5.
 //   F (111c) asked the linter for permission to merge; it said no;
-//      merged anyway, blamed the 3am deploy — 4W 6L, margin -1.
+//      merged anyway, blamed the 3am deploy — 5W 5L, margin -1.
 //      Elements 1, 2, 3, 5.
 // Head-to-head round 2: D beats E (margin 2), D beats F (margin 2),
 // E beats F (margin 1). D also beats round-1 best A (margin 2: bigger
